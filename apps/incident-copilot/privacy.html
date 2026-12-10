@@ -13,12 +13,19 @@ h1{margin:0 0 4px;font-size:26px;line-height:1.25}h2{font-size:18px;margin:24px 
 .sub{color:var(--mute);margin:0 0 8px}a{color:var(--acc)}ul{padding-left:20px}li{margin:4px 0}
 </style></head><body><main>
 <h1>Privacy policy: Incident Copilot for Jira</h1>
-<p class="sub">Effective 9 December 2026</p>
+<p class="sub">Effective 10 December 2026 (updated: optional write actions)</p>
 <p>Incident Copilot is an Atlassian Forge app for Jira made by Haitham Eldesouky. It finds similar past incidents, scores the risk of change tickets, checks maintenance windows and drafts postmortems. This page explains what it does with your data.</p>
 <h2>What the app reads</h2>
 <ul>
   <li>The Jira issues you open or name: summary, description, priority, status, dates, comments, status history, reporter and assignee display names.</li>
   <li>Search results from Jira for similar issues. All reads run as the signed-in user, so Jira only returns issues that user may already see.</li>
+</ul>
+<h2>What the app writes to Jira (only when you ask)</h2>
+<ul>
+  <li>By default the app only reads. It changes Jira only when a user clicks one of two buttons in the issue panel, or confirms the matching request to the Rovo agent or an MCP client:</li>
+  <li><strong>Add as comment</strong>: adds the postmortem draft to the issue as a comment.</li>
+  <li><strong>Link as related</strong>: adds Jira "relates to" links between the issue and the similar issues it found.</li>
+  <li>These writes run as the signed-in user, so Jira's own permissions apply, and they show in the issue history under that user's name. Nothing is written on a schedule or in the background.</li>
 </ul>
 <h2>What the app stores</h2>
 <ul>
@@ -28,7 +35,7 @@ h1{margin:0 0 4px;font-size:26px;line-height:1.25}h2{font-size:18px;margin:24px 
 <h2>What the app does not do</h2>
 <ul>
   <li>It runs entirely on Atlassian Forge and sends no data to any outside server or AI service.</li>
-  <li>It does not change your issues. It has read access to Jira work items only.</li>
+  <li>It does not edit, move, delete or reassign your issues. Its only writes are the comment and links described above, when a user asks for them.</li>
   <li>No analytics, advertising or tracking. Data is never sold or shared.</li>
 </ul>
 <h2>Atlassian</h2>
